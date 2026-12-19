@@ -12,7 +12,6 @@
 
 !Line
 ||uts-front.line-apps.com^$badfilter
-|uts-front.line-apps.com|$ctag=~os_android
 
 !Web Proxy Auto-Discovery Protocol
 ||wpad.*|$ctag=os_windows
