@@ -29,7 +29,7 @@
 |*.help.every1dns.net|$dnsrewrite=NOERROR;CNAME;help.every1dns.net
 
 !Discord
-||discord.media|$dnsrewrite=NOERROR;CNAME;latency.discord.media,denyallow=latency.discord.media|seas.discord.media
+||discord.media|$dnsrewrite=NOERROR;CNAME;latency.discord.media,denyallow=latency.discord.media
 
 !NextDNS
 |*.test.nextdns.io|$dnsrewrite=NOERROR;CNAME;test.nextdns.io
