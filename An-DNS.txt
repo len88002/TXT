@@ -29,7 +29,7 @@
 |*.help.every1dns.net|$dnsrewrite=NOERROR;CNAME;help.every1dns.net
 
 !Discord
-||discord.media|$dnsrewrite=NOERROR;CNAME;latency.discord.media,denyallow=latency.discord.media
+||discord.media|$dnsrewrite=NOERROR;CNAME;latency.discord.media,denyallow=latency.discord.media|seas.discord.media
 
 !NextDNS
 |*.test.nextdns.io|$dnsrewrite=NOERROR;CNAME;test.nextdns.io
@@ -42,7 +42,7 @@
 |*.taipeifubon.com.tw|$dnstype=~A,dnsrewrite=NXDOMAIN
 
 !Twtch
-||ext-twitch.tv|$dnsrewrite=NOERROR;CNAME;supervisor.ext-twitch.tv,denyallow=supervisor.ext-twitch.tv|seas.discord.media
+||ext-twitch.tv|$dnsrewrite=NOERROR;CNAME;supervisor.ext-twitch.tv,denyallow=supervisor.ext-twitch.tv
 
 
 !NXDOMAIN
